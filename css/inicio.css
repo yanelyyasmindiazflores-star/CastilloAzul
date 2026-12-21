@@ -1,0 +1,100 @@
+/* Estilos exclusivos de la portada. El resto del sitio usa styles.css. */
+.inicio {
+  --serif: Georgia, 'Times New Roman', serif;
+}
+
+/* Cabecera superpuesta en escritorio y menú HTML nativo en móvil. */
+.inicio .cabecera {
+  position: absolute;
+  inset: 0 0 auto;
+}
+
+/* Fachada enmarcada, con el vitral como motivo de fondo. */
+.portada {
+  position: relative;
+  display: grid;
+  min-height: clamp(40rem, 94svh, 52rem);
+  border-bottom: 3px double var(--oro-claro);
+  background: var(--vitral) left -45px top 100px / 215px auto no-repeat, linear-gradient(115deg, var(--noche) 15%, var(--azul-profundo) 78%, #213952);
+  color: var(--celeste);
+}
+.portada-fachada {
+  position: absolute;
+  inset: 7.75rem max(40px, calc((100% - 1160px) / 2)) auto auto;
+  width: min(calc(50% - 31px), 600px);
+  height: calc(100% - 13.15rem);
+  object-fit: cover;
+  object-position: center 49%;
+  padding: .55rem;
+  border: 1px solid var(--oro-claro);
+  background: var(--noche);
+  outline: 1px solid #bd9a6266;
+  outline-offset: 3px;
+  box-shadow: 0 14px 36px #060e1880;
+}
+.portada-contenido { display: grid; grid-template-rows: 1fr auto; align-items: center; row-gap: 2rem; padding-block: 8.5rem 1.25rem; }
+.portada-texto { max-width: min(45%, 35rem); }
+.portada .ceja, .inicio-oscuro .ceja, .inicio-pie-columnas .ceja { color: var(--dorado); }
+.portada .ceja-linea::before { flex: 0 0 26px; background: var(--dorado); }
+.portada h1 { color: var(--blanco); margin-block: .9rem 1rem; font-size: clamp(3.35rem, 6.4vw, 6.1rem); font-weight: 400; line-height: .96; }
+.portada h1 em { display: block; color: var(--dorado); font-size: .79em; }
+.portada-bajada, .inicio-entradilla { max-width: 42ch; font: 400 clamp(1.16rem, 2vw, 1.45rem)/1.45 var(--serif); }
+.portada .acciones { margin-top: 1.45rem; }
+.portada-pie { display: flex; justify-content: space-between; align-items: center; gap: .7rem; border-top: 1px solid #bd9a6270; padding-top: .65rem; font-size: .83rem; }
+.portada-pie a { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; color: var(--blanco); text-decoration: none; }
+.portada-pie a:hover { text-decoration: underline; }
+.portada-pie a span { color: var(--dorado); font-size: 1.3rem; }
+.inicio :is(.portada, .inicio-oscuro) :focus-visible { outline-color: var(--dorado); }
+
+/* Bloques editoriales de la portada. */
+.inicio h2, .inicio h3 { font-weight: 400; }
+.titulo-linea::after { content: ''; display: block; width: 8.25rem; height: 1rem; margin-block: .65rem .8rem; background: var(--filete) left center / contain no-repeat; }
+.inicio-explora { background: var(--marfil-profundo); border-block: 1px solid var(--borde); }
+.tarjetas-inicio .tarjeta a { display: block; height: 100%; text-decoration: none; }
+.tarjetas-inicio .tarjeta a:focus-visible { outline-offset: -2px; }
+.tarjetas-inicio img { aspect-ratio: 4 / 3; object-fit: cover; }
+.tarjetas-inicio a:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
+.tarjetas-inicio h3 span { color: var(--oro); font-size: .78em; }
+.inicio-oscuro { border-block: 1px solid var(--oro-claro); background: var(--vitral) right 5% top 1.25rem / 123px auto no-repeat, linear-gradient(105deg, var(--noche), var(--azul-profundo)); color: var(--celeste); }
+.inicio-oscuro h2, .inicio .pie h2 { color: var(--blanco); }
+.inicio-mosaico-encabezado { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem 2rem; }
+.inicio-mosaico { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: .9rem; }
+.inicio-mosaico img { height: clamp(14rem, 26vw, 24rem); object-fit: cover; border: 1px solid var(--oro-claro); padding: .32rem; background: var(--noche); }
+.inicio-mosaico img:nth-child(2) { object-position: center 30%; }
+.opciones-visita { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.opciones-visita .boton { min-height: 3.25rem; }
+.inicio-pie-columnas { display: grid; grid-template-columns: 1.4fr .9fr 1fr; gap: 1.5rem 2rem; padding-bottom: 1.4rem; border-bottom: 1px solid #bd9a6260; }
+.inicio-pie-columnas h2 { font-size: 1.35rem; margin-block: .25rem .55rem; }
+.inicio-pie-columnas ul { list-style: none; padding: 0; }
+.inicio-pie-columnas .pie-links { margin-top: .5rem; }
+
+@media (max-width: 1050px) {
+  .inicio .cabecera { position: relative; }
+  .portada { min-height: clamp(32rem, 73svh, 42rem); }
+  .portada-fachada { top: 2.3rem; height: calc(100% - 7.7rem); }
+  .portada-contenido { padding-top: 2.3rem; }
+  .portada h1 { font-size: clamp(3.05rem, 6.3vw, 4.2rem); }
+}
+
+@media (max-width: 820px) {
+  .portada { min-height: 0; background-position: right -35px bottom 3rem, center; background-size: 150px auto, auto; }
+  .portada-fachada { position: static; width: calc(100% - 80px); height: auto; aspect-ratio: 4 / 3; max-height: 26rem; margin: 1.2rem auto 0; padding: .35rem; }
+  .portada-contenido { row-gap: 1.3rem; padding-top: 1.45rem; }
+  .portada-texto { max-width: 36rem; }
+  .portada h1 { font-size: clamp(2.95rem, 12vw, 5.2rem); }
+}
+
+@media (max-width: 720px) {
+  .portada-fachada { width: calc(100% - 36px); max-height: 24rem; }
+  .opciones-visita { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .inicio-mosaico { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .inicio-mosaico img { height: clamp(10rem, 38vw, 16rem); }
+  .inicio-mosaico img:first-child { grid-column: 1 / -1; }
+  .inicio-cafe figure { order: 1; }
+  .inicio-pie-columnas { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 470px) {
+  .portada-pie > span { display: none; }
+  .opciones-visita .boton { padding-inline: .5rem; }
+}

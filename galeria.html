@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Álbum fotográfico de la fachada, las salas y el café del Castillo Azul de Tarija.">
+  <title>Galería | Castillo Azul de Tarija</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <script src="js/galeria.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor navegacion">
+      <a class="marca" href="index.html"><span class="emblema" aria-hidden="true"><span></span></span><span class="marca-texto"><strong>Castillo Azul</strong><small>Tarija · Bolivia</small></span></a>
+      <nav class="menu-escritorio" aria-label="Navegación principal"><ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a href="atractivos.html">Recorrido</a></li>
+        <li><a href="galeria.html" aria-current="page">Galería</a></li>
+        <li><a href="como-llegar.html">Cómo llegar</a></li>
+        <li><a href="gastronomia-servicios.html">Cafetería y servicios</a></li>
+        <li><a href="contacto.php">Contacto</a></li>
+        <li><a href="index.html#planifica">Planifica tu visita</a></li>
+      </ul></nav>
+      <details class="menu-movil"><summary>Menú</summary><nav aria-label="Navegación principal"><ul class="menu">
+        <li><a href="index.html">Inicio</a></li><li><a href="historia.html">Historia</a></li><li><a href="atractivos.html">Recorrido</a></li><li><a href="galeria.html" aria-current="page">Galería</a></li><li><a href="como-llegar.html">Cómo llegar</a></li><li><a href="gastronomia-servicios.html">Cafetería y servicios</a></li><li><a href="contacto.php">Contacto</a></li>
+        <li><a href="index.html#planifica">Planifica tu visita</a></li>
+      </ul></nav></details>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="encabezado-pagina">
+      <img class="banner-foto" src="img/cielorraso-pintado.webp" width="1280" height="960" alt="Paneles pintados con figuras y marcos ornamentales en el techo">
+      <div class="contenedor banner-texto">
+      <p class="ceja">03 / Archivo fotográfico</p><h1>El castillo en imágenes</h1><p class="banner-resumen">Explora las fotos de la visita. Pulsa una para ampliarla y ciérrala con Esc, con el botón Cerrar o pulsando el fondo.</p>
+      <div class="acciones"><a class="boton boton-dorado" href="#exterior">Exterior <span aria-hidden="true">↓</span></a><a class="boton boton-claro" href="#interior">Interiores</a><a class="boton boton-claro" href="#pausa">La cafetería</a></div>
+    </div></header>
+
+    <div class="contenedor filtro-galeria" id="filtros-galeria" hidden>
+      <p id="filtros-titulo">Filtrar por álbum</p>
+      <div class="acciones" role="group" aria-labelledby="filtros-titulo">
+        <button class="boton boton-secundario" type="button" data-album="todos" aria-pressed="true">Todos</button>
+        <button class="boton boton-secundario" type="button" data-album="exterior" aria-pressed="false">Exterior</button>
+        <button class="boton boton-secundario" type="button" data-album="interior" aria-pressed="false">Interiores</button>
+        <button class="boton boton-secundario" type="button" data-album="pausa" aria-pressed="false">La cafetería</button>
+      </div>
+      <p class="pequeno" id="estado-galeria" role="status">Se muestran todos los álbumes.</p>
+    </div>
+
+    <section class="seccion contenedor" id="exterior" aria-labelledby="exterior-titulo">
+      <div class="intro bloque-titulo"><p class="ceja">Álbum 01</p><h2 id="exterior-titulo">Fachada, jardín y terraza</h2></div>
+      <div class="galeria">
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-fachada"><img src="img/castillo-azul-fachada.webp" width="1280" height="960" loading="lazy" alt="Ampliar: fachada azul con ambas torres"></button>
+          <div class="visor" id="visor-fachada" popover="auto" role="dialog" aria-labelledby="foto-fachada">
+            <div class="visor-barra"><p>Fachada sobre la calle Bolívar</p><button class="visor-cerrar" type="button" popovertarget="visor-fachada" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/castillo-azul-fachada.webp" width="1280" height="960" loading="lazy" alt="Fachada azul y blanca del Castillo Azul con sus dos torres">
+          </div>
+          <figcaption id="foto-fachada">Fachada sobre la calle Bolívar</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-entrada"><img src="img/entrada-principal.webp" width="1200" height="900" loading="lazy" alt="Ampliar: reja blanca y pilares del ingreso"></button>
+          <div class="visor" id="visor-entrada" popover="auto" role="dialog" aria-labelledby="foto-entrada">
+            <div class="visor-barra"><p>Entrada principal</p><button class="visor-cerrar" type="button" popovertarget="visor-entrada" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/entrada-principal.webp" width="1200" height="900" loading="lazy" alt="Reja blanca y pilares del ingreso principal del castillo">
+          </div>
+          <figcaption id="foto-entrada">Entrada principal</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-arcos"><img class="arriba" src="img/arcos-de-la-fachada.webp" width="840" height="1120" loading="lazy" alt="Ampliar: arcos ojivales sobre las ventanas"></button>
+          <div class="visor" id="visor-arcos" popover="auto" role="dialog" aria-labelledby="foto-arcos">
+            <div class="visor-barra"><p>Ritmo de arcos y molduras</p><button class="visor-cerrar" type="button" popovertarget="visor-arcos" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/arcos-de-la-fachada.webp" width="840" height="1120" loading="lazy" alt="Arcos ojivales blancos sobre las ventanas de la fachada azul">
+          </div>
+          <figcaption id="foto-arcos">Ritmo de arcos y molduras</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-torre"><img class="arriba" src="img/torre-desde-el-jardin.webp" width="840" height="1120" loading="lazy" alt="Ampliar: torre del castillo vista desde el jardín"></button>
+          <div class="visor" id="visor-torre" popover="auto" role="dialog" aria-labelledby="foto-torre">
+            <div class="visor-barra"><p>Torre vista desde el jardín</p><button class="visor-cerrar" type="button" popovertarget="visor-torre" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/torre-desde-el-jardin.webp" width="840" height="1120" loading="lazy" alt="Torre azul y blanca vista desde el jardín">
+          </div>
+          <figcaption id="foto-torre">Torre vista desde el jardín</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-terraza"><img src="img/terraza-y-cupulas.webp" width="840" height="1120" loading="lazy" alt="Ampliar: remates azules junto a la terraza"></button>
+          <div class="visor" id="visor-terraza" popover="auto" role="dialog" aria-labelledby="foto-terraza">
+            <div class="visor-barra"><p>Terraza y remates de las torres</p><button class="visor-cerrar" type="button" popovertarget="visor-terraza" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/terraza-y-cupulas.webp" width="840" height="1120" loading="lazy" alt="Terraza del castillo y remates azules de las torres">
+          </div>
+          <figcaption id="foto-terraza">Terraza y remates de las torres</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-placa"><img src="img/placa-conmemorativa.webp" width="1120" height="840" loading="lazy" alt="Ampliar: placa de bienvenida a escritores y artistas"></button>
+          <div class="visor" id="visor-placa" popover="auto" role="dialog" aria-labelledby="foto-placa">
+            <div class="visor-barra"><p>Placa de un encuentro cultural</p><button class="visor-cerrar" type="button" popovertarget="visor-placa" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/placa-conmemorativa.webp" width="1120" height="840" loading="lazy" alt="Placa azul de bienvenida a escritores y artistas">
+          </div>
+          <figcaption id="foto-placa">Placa de un encuentro cultural</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="seccion seccion-suave" id="interior" aria-labelledby="interior-titulo"><div class="contenedor">
+      <div class="intro bloque-titulo"><p class="ceja">Álbum 02</p><h2 id="interior-titulo">Salones y detalles</h2></div>
+      <div class="galeria">
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-cielorraso"><img src="img/cielorraso-pintado.webp" width="1280" height="960" loading="lazy" alt="Ampliar: paneles pintados en el techo"></button>
+          <div class="visor" id="visor-cielorraso" popover="auto" role="dialog" aria-labelledby="foto-cielorraso">
+            <div class="visor-barra"><p>Paneles del cielorraso</p><button class="visor-cerrar" type="button" popovertarget="visor-cielorraso" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/cielorraso-pintado.webp" width="1280" height="960" loading="lazy" alt="Dos paneles decorativos con figuras pintadas en el techo">
+          </div>
+          <figcaption id="foto-cielorraso">Paneles del cielorraso</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-sala"><img class="arriba" src="img/sala-de-reuniones.webp" width="840" height="1120" loading="lazy" alt="Ampliar: mesa larga de la sala de reuniones"></button>
+          <div class="visor" id="visor-sala" popover="auto" role="dialog" aria-labelledby="foto-sala">
+            <div class="visor-barra"><p>Sala de reuniones</p><button class="visor-cerrar" type="button" popovertarget="visor-sala" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/sala-de-reuniones.webp" width="840" height="1120" loading="lazy" alt="Mesa larga de la sala de reuniones bajo el techo decorado">
+          </div>
+          <figcaption id="foto-sala">Sala de reuniones</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-vitrales"><img class="arriba" src="img/vitrales-de-colores.webp" width="840" height="1120" loading="lazy" alt="Ampliar: ventanas de arco con vidrios de colores"></button>
+          <div class="visor" id="visor-vitrales" popover="auto" role="dialog" aria-labelledby="foto-vitrales">
+            <div class="visor-barra"><p>Vitrales de colores</p><button class="visor-cerrar" type="button" popovertarget="visor-vitrales" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/vitrales-de-colores.webp" width="840" height="1120" loading="lazy" alt="Ventanas de arco con vidrios verdes, amarillos y azules">
+          </div>
+          <figcaption id="foto-vitrales">Vitrales de colores</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-salon"><img src="img/salon-ornamentado.webp" width="840" height="1120" loading="lazy" alt="Ampliar: salón con muebles tallados y papel estampado"></button>
+          <div class="visor" id="visor-salon" popover="auto" role="dialog" aria-labelledby="foto-salon">
+            <div class="visor-barra"><p>Salón ornamentado</p><button class="visor-cerrar" type="button" popovertarget="visor-salon" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/salon-ornamentado.webp" width="840" height="1120" loading="lazy" alt="Salón con muebles tallados, papel estampado y un remate azul sobre la puerta">
+          </div>
+          <figcaption id="foto-salon">Salón ornamentado</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-piano"><img src="img/piano-y-reloj.webp" width="840" height="1120" loading="lazy" alt="Ampliar: piano y reloj de pared"></button>
+          <div class="visor" id="visor-piano" popover="auto" role="dialog" aria-labelledby="foto-piano">
+            <div class="visor-barra"><p>Piano y reloj de pared</p><button class="visor-cerrar" type="button" popovertarget="visor-piano" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/piano-y-reloj.webp" width="840" height="1120" loading="lazy" alt="Piano oscuro bajo un reloj de pared y junto a un candelabro">
+          </div>
+          <figcaption id="foto-piano">Piano y reloj de pared</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-espejo"><img src="img/espejo-dorado.webp" width="1200" height="900" loading="lazy" alt="Ampliar: espejo rectangular con marco dorado"></button>
+          <div class="visor" id="visor-espejo" popover="auto" role="dialog" aria-labelledby="foto-espejo">
+            <div class="visor-barra"><p>Espejo de marco ornamentado</p><button class="visor-cerrar" type="button" popovertarget="visor-espejo" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/espejo-dorado.webp" width="1200" height="900" loading="lazy" alt="Espejo rectangular con marco dorado y molduras">
+          </div>
+          <figcaption id="foto-espejo">Espejo de marco ornamentado</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-empapelado"><img src="img/empapelado-original.webp" width="840" height="1120" loading="lazy" alt="Ampliar: motivos del empapelado"></button>
+          <div class="visor" id="visor-empapelado" popover="auto" role="dialog" aria-labelledby="foto-empapelado">
+            <div class="visor-barra"><p>Motivos del empapelado</p><button class="visor-cerrar" type="button" popovertarget="visor-empapelado" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/empapelado-original.webp" width="840" height="1120" loading="lazy" alt="Detalle del papel estampado en un rincón de la habitación">
+          </div>
+          <figcaption id="foto-empapelado">Motivos del empapelado</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-retrato"><img src="img/retrato-enmarcado.webp" width="1200" height="900" loading="lazy" alt="Ampliar: fotografía antigua enmarcada"></button>
+          <div class="visor" id="visor-retrato" popover="auto" role="dialog" aria-labelledby="foto-retrato">
+            <div class="visor-barra"><p>Retrato enmarcado</p><button class="visor-cerrar" type="button" popovertarget="visor-retrato" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/retrato-enmarcado.webp" width="1200" height="900" loading="lazy" alt="Fotografía antigua con marco de madera">
+          </div>
+          <figcaption id="foto-retrato">Retrato enmarcado</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-lampara"><img src="img/lampara-y-cielorraso.webp" width="840" height="1120" loading="lazy" alt="Ampliar: lámpara colgante junto al techo decorado"></button>
+          <div class="visor" id="visor-lampara" popover="auto" role="dialog" aria-labelledby="foto-lampara">
+            <div class="visor-barra"><p>Lámpara bajo el cielorraso</p><button class="visor-cerrar" type="button" popovertarget="visor-lampara" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/lampara-y-cielorraso.webp" width="840" height="1120" loading="lazy" alt="Lámpara colgante bajo las molduras del techo decorado">
+          </div>
+          <figcaption id="foto-lampara">Lámpara bajo el cielorraso</figcaption>
+        </figure>
+      </div>
+    </div></section>
+
+    <section class="seccion contenedor" id="pausa" aria-labelledby="pausa-titulo">
+      <div class="intro bloque-titulo"><p class="ceja">Álbum 03</p><h2 id="pausa-titulo">La cafetería del castillo</h2></div>
+      <div class="galeria">
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-barra"><img src="img/barra-del-cafe.webp" width="1200" height="900" loading="lazy" alt="Ampliar: mostrador de madera y repisas iluminadas"></button>
+          <div class="visor" id="visor-barra" popover="auto" role="dialog" aria-labelledby="foto-barra">
+            <div class="visor-barra"><p>Barra del café</p><button class="visor-cerrar" type="button" popovertarget="visor-barra" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/barra-del-cafe.webp" width="1200" height="900" loading="lazy" alt="Mostrador de madera del café con repisas iluminadas">
+          </div>
+          <figcaption id="foto-barra">Barra del café</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-patio"><img src="img/patio-del-cafe.webp" width="1200" height="900" loading="lazy" alt="Ampliar: mesas del patio frente al edificio azul y blanco"></button>
+          <div class="visor" id="visor-patio" popover="auto" role="dialog" aria-labelledby="foto-patio">
+            <div class="visor-barra"><p>Mesas del patio</p><button class="visor-cerrar" type="button" popovertarget="visor-patio" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/patio-del-cafe.webp" width="1200" height="900" loading="lazy" alt="Mesas del patio frente al edificio azul y blanco del café">
+          </div>
+          <figcaption id="foto-patio">Mesas del patio</figcaption>
+        </figure>
+        <figure class="foto-galeria">
+          <button class="miniatura" type="button" popovertarget="visor-bebida"><img class="arriba" src="img/bebida-del-cafe.webp" width="750" height="1000" loading="lazy" alt="Ampliar: El Heredero Dorado"></button>
+          <div class="visor" id="visor-bebida" popover="auto" role="dialog" aria-labelledby="foto-bebida">
+            <div class="visor-barra"><p>El Heredero Dorado</p><button class="visor-cerrar" type="button" popovertarget="visor-bebida" popovertargetaction="hide" autofocus>Cerrar <span aria-hidden="true">×</span></button></div>
+            <img src="img/bebida-del-cafe.webp" width="750" height="1000" loading="lazy" alt="El Heredero Dorado, frappé de durazno servido sobre un plato de cerámica azul">
+          </div>
+          <figcaption id="foto-bebida">El Heredero Dorado</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie"><div class="contenedor">
+    <div class="pie-superior"><a class="marca" href="index.html"><span class="escudo" aria-hidden="true">✦</span><span class="marca-texto"><strong>Castillo Azul</strong><small>Tarija · Bolivia</small></span></a><div class="pie-links"><a href="como-llegar.html">Planear la visita</a><a href="historia.html#fuentes">Fuentes</a><a href="contacto.php#creditos">Créditos</a></div></div>
+    <p class="pie-inferior">Guía cultural estudiantil · Programación Web II · UPDS</p>
+  </div></footer>
+</body>
+</html>
